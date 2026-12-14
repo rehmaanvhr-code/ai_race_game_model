@@ -1,0 +1,6 @@
+policy,safety_a,safety_b,disaster_prob
+winner takes all race,0.3,0.3,0.42
+benefit sharing (enmity 0.7),0.7,0.7,0.18000000000000002
+"safety floor 0.9, token verification",0.4,0.4,0.36
+"safety floor 0.9, credible verification",0.9,0.9,0.059999999999999984
+credible floor plus benefit sharing,0.9,0.9,0.059999999999999984

@@ -1,0 +1,40 @@
+{
+  "speed_gain": 2.0,
+  "noise": 1.0,
+  "base_risk": 0.6,
+  "enmity": 1.0,
+  "capability_gap": 0.0,
+  "safety_floor": 0.0,
+  "detection": 0.0,
+  "speed_gain_levels": [
+    1.0,
+    2.0,
+    4.0
+  ],
+  "policies": {
+    "winner takes all race": {},
+    "benefit sharing (enmity 0.7)": {
+      "enmity": 0.7
+    },
+    "safety floor 0.9, token verification": {
+      "safety_floor": 0.9,
+      "detection": 0.05
+    },
+    "safety floor 0.9, credible verification": {
+      "safety_floor": 0.9,
+      "detection": 0.5
+    },
+    "credible floor plus benefit sharing": {
+      "safety_floor": 0.9,
+      "detection": 0.5,
+      "enmity": 0.7
+    }
+  },
+  "notes": {
+    "speed_gain": "How much dropping all safety work speeds a developer up, in units of the capability gap.",
+    "noise": "Luck in who deploys first. Higher means the outcome depends less on effort.",
+    "base_risk": "Chance of disaster if the winner did no safety work at all.",
+    "enmity": "0 means a developer is as happy with a safe win by its rival as with its own. 1 means a rival win is worth nothing.",
+    "detection": "Chance that a developer below the safety floor is caught and stopped."
+  }
+}
